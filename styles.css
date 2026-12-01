@@ -200,8 +200,7 @@ strong, b { font-weight: 600; color: var(--ink); }
 .portrait-ring::after { left: auto; right: 20px; top: 12%; width: 7px; height: 7px; background: var(--gold); }
 @keyframes spin { to { transform: rotate(360deg); } }
 .portrait { width: 228px; aspect-ratio: 1; border-radius: 50%; overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); background: var(--surface); }
-/* Source image is a circle on a dark square; zoom slightly so the corners never show. */
-.portrait img { width: 100%; height: 100%; object-fit: cover; transform: scale(1.14); }
+.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
 
 @media (max-width: 720px) {
   .hero { grid-template-columns: 1fr; gap: 24px; padding-top: 36px; padding-bottom: 40px; }
